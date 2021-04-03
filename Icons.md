@@ -9,9 +9,9 @@
 
 ## Nucleic Acids
 
-| Image | Description | 
-|---|---|
-| <img height="60" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/DNA_chemical_structure.svg/206px-DNA_chemical_structure.svg.png"> | DNA Structure |
+| Image | Description | Downloads |
+|---|---|---|
+| <img height="60" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/DNA_chemical_structure.svg/206px-DNA_chemical_structure.svg.png"> | DNA Structure | [svg](https://upload.wikimedia.org/wikipedia/commons/e/e4/DNA_chemical_structure.svg) • [png](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/DNA_chemical_structure.svg/1500px-DNA_chemical_structure.svg.png) |
 | <img height="60" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Base_pair_GC.svg/320px-Base_pair_GC.svg.png"> | GC bp |
 | <img height="60" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Base_pair_AT.svg/320px-Base_pair_AT.svg.png"> | AT bp |
 | <img height="60" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/A-DNA%2C_B-DNA_and_Z-DNA.png/320px-A-DNA%2C_B-DNA_and_Z-DNA.png"> | ABZ |
